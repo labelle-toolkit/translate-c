@@ -9,7 +9,8 @@
 
     .dependencies = .{
         .aro = .{
-            .url = "git+https://codeberg.org/ziglang/arocc?ref=zig-0.17.x#630d99ed60fe61ccabe721f1af60881f8b2adde3",
+            // labelle copy: the same commit and hash, from GitHub instead of Codeberg.
+            .url = "https://github.com/labelle-toolkit/arocc/archive/630d99ed60fe61ccabe721f1af60881f8b2adde3.tar.gz",
             .hash = "aro-0.0.0-JSD1QvCRNwC2O1Jkop9TO6sXb1U1vhrH8FnYK1VdEMKn",
         },
     },
